@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>المدونة الطبية | عيادة الرعاية الشاملة</title>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="styles.css" />
+		<style>
+			.blog-hero {
+				background: linear-gradient(
+					180deg,
+					rgba(11, 132, 255, 0.1),
+					transparent
+				);
+				text-align: center;
+				padding: 100px 20px 60px;
+			}
+			.blog-hero h2 {
+				color: var(--primary);
+				font-size: 38px;
+				margin-bottom: 10px;
+			}
+			.blog-hero p {
+				color: var(--muted);
+				font-size: 18px;
+			}
+
+			.articles-grid {
+				display: grid;
+				grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+				gap: 30px;
+				margin-top: 40px;
+			}
+			.article-card {
+				background: white;
+				box-shadow: var(--shadow);
+				border-radius: var(--radius);
+				overflow: hidden;
+				transition: transform 0.3s ease;
+			}
+			.article-card:hover {
+				transform: translateY(-6px);
+			}
+			.article-card img {
+				width: 100%;
+				height: 200px;
+				object-fit: cover;
+			}
+			.article-card .content {
+				padding: 20px;
+			}
+			.article-card h4 {
+				color: var(--primary);
+				margin: 0 0 10px;
+				font-size: 20px;
+			}
+			.article-card p {
+				color: var(--muted);
+				font-size: 16px;
+				line-height: 1.7;
+			}
+
+			.blog-faq {
+				background: #f8fbff;
+				padding: 80px 20px;
+				margin-top: 50px;
+			}
+			.blog-faq h3 {
+				text-align: center;
+				color: var(--primary);
+				font-size: 28px;
+			}
+			.blog-faq .faq-list {
+				max-width: 900px;
+				margin: 40px auto 0;
+			}
+			.faq-item {
+				background: white;
+				box-shadow: var(--shadow);
+				border-radius: var(--radius);
+				margin-bottom: 20px;
+				padding: 20px;
+				cursor: pointer;
+				transition: 0.3s;
+			}
+			.faq-item:hover {
+				background: #f0f8ff;
+			}
+			.faq-item h4 {
+				margin: 0 0 8px;
+				color: var(--primary);
+			}
+			.faq-item p {
+				color: var(--muted);
+				margin: 0;
+				display: none;
+			}
+			.faq-item.active p {
+				display: block;
+			}
+
+			@media (max-width: 768px) {
+				.blog-hero h2 {
+					font-size: 30px;
+				}
+			}
+		</style>
+	</head>
+
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<div class="brand">
+					<img
+						src="images/logo.jpg"
+						alt="شعار العيادة"
+						class="logo"
+					/>
+					<div class="brand-text">
+						<h1>عيادة الرعاية الشاملة</h1>
+						<p class="tag">رعاية طبية متميزة بثقة واحتراف</p>
+					</div>
+				</div>
+				<nav class="nav">
+					<a href="index.html">الرئيسية</a>
+					<a href="#articles">المقالات</a>
+					<a href="#faq">الأسئلة الطبية</a>
+					<a href="index.html#contact" class="cta">احجز موعد</a>
+				</nav>
+				<button class="nav-toggle" aria-label="القائمة">☰</button>
+			</div>
+		</header>
+
+		<section class="blog-hero">
+			<h2>مدونة العيادة الطبية</h2>
+			<p>
+				مقالات طبية شاملة - معلومات موثوقة تساعدك على فهم صحتك بشكل أفضل
+			</p>
+		</section>
+
+		<section id="articles" class="section">
+			<div class="container">
+				<div class="articles-grid">
+					<div class="article-card">
+						<img src="images/heart.jpg" alt="صحة القلب" />
+						<div class="content">
+							<h4>كيف تحافظ على صحة قلبك؟</h4>
+							<p>
+								صحة القلب تبدأ من نمط الحياة اليومي، مثل التغذية
+								السليمة، النشاط البدني، وتجنب التدخين. تناول
+								الخضروات، مارس المشي، وراقب ضغطك بانتظام.
+							</p>
+						</div>
+					</div>
+
+					<div class="article-card">
+						<img src="images/teeth.webp" alt="العناية بالأسنان" />
+						<div class="content">
+							<h4>العناية اليومية بالأسنان</h4>
+							<p>
+								تفريش الأسنان مرتين يوميًا والخيط الطبي يقللان
+								خطر التسوس. كما يجب زيارة طبيب الأسنان كل 6 أشهر
+								للفحص الدوري والعناية باللثة.
+							</p>
+						</div>
+					</div>
+
+					<div class="article-card">
+						<img src="images/children.jpg" alt="صحة الأطفال" />
+						<div class="content">
+							<h4>صحة الأطفال والتغذية</h4>
+							<p>
+								يحتاج الأطفال لتغذية متوازنة تشمل البروتينات
+								والفواكه والخضروات. تجنب الأطعمة المصنعة وقلل من
+								السكريات للحفاظ على المناعة والنمو السليم.
+							</p>
+						</div>
+					</div>
+
+					<div class="article-card">
+						<img src="images/suger.jpg" alt="الضغط والسكر" />
+						<div class="content">
+							<h4>الفرق بين ارتفاع الضغط والسكري</h4>
+							<p>
+								كلا المرضين من أكثر الأمراض المزمنة انتشارًا.
+								الضغط يؤثر على الأوعية الدموية، والسكري على
+								مستويات الجلوكوز في الدم — لكن الوقاية واحدة:
+								أسلوب حياة صحي.
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="faq" class="blog-faq">
+			<h3>أسئلة شائعة وإجابات طبية</h3>
+			<div class="faq-list">
+				<div class="faq-item">
+					<h4>ما أفضل وقت لتناول الدواء؟</h4>
+					<p>
+						يُفضل اتباع تعليمات الطبيب أو النشرة الدوائية. بعض
+						الأدوية تؤخذ قبل الطعام لتسريع الامتصاص، وأخرى بعده
+						لتجنب اضطرابات المعدة.
+					</p>
+				</div>
+
+				<div class="faq-item">
+					<h4>هل الصيام يؤثر على ضغط الدم أو السكر؟</h4>
+					<p>
+						قد يؤثر على المرضى المزمنين، لذا يُنصح باستشارة الطبيب
+						قبل الصيام لتعديل جرعات الدواء ومتابعة الحالة أثناء
+						النهار.
+					</p>
+				</div>
+
+				<div class="faq-item">
+					<h4>كيف أتعرف على نقص فيتامين د؟</h4>
+					<p>
+						أعراضه تشمل التعب العام وآلام العضلات والمفاصل. يمكن
+						الكشف عنه بتحليل دم بسيط ويُعالج بالمكملات وتعرض الشمس
+						المعتدل.
+					</p>
+				</div>
+
+				<div class="faq-item">
+					<h4>ما هي النصائح بعد العمليات الجراحية؟</h4>
+					<p>
+						الراحة، التغذية الجيدة، وتجنب المجهود الشديد أساسية. يجب
+						أيضًا متابعة الجرح مع الطبيب لتفادي الالتهابات.
+					</p>
+				</div>
+			</div>
+		</section>
+
+		<footer class="site-footer">
+			<div class="container footer-grid">
+				<div class="footer-about">
+					<h4>عيادة الرعاية الشاملة</h4>
+					<p>
+						نقدم أفضل الخدمات الطبية بأحدث الأجهزة وفريق طبي متخصص
+						لخدمتك دائمًا.
+					</p>
+				</div>
+				<div class="footer-links">
+					<h4>روابط</h4>
+					<ul>
+						<li><a href="index.html">الرئيسية</a></li>
+						<li><a href="index.html#services">الخدمات</a></li>
+						<li><a href="#faq">الأسئلة</a></li>
+					</ul>
+				</div>
+				<div class="footer-contact">
+					<h4>تواصل معنا</h4>
+					<p>📍 القاهرة، شارع الصحة الرئيسي</p>
+					<p>📞 010-1234-5678</p>
+				</div>
+			</div>
+			<div class="footer-bottom">
+				<p>© 2025 عيادة الرعاية الشاملة. جميع الحقوق محفوظة.</p>
+			</div>
+		</footer>
+
+		<script>
+			// FAQ Toggle
+			document.querySelectorAll(".faq-item").forEach((item) => {
+				item.addEventListener("click", () => {
+					item.classList.toggle("active");
+				});
+			});
+
+			// Nav toggle
+			document
+				.querySelector(".nav-toggle")
+				?.addEventListener("click", () => {
+					document.querySelector(".nav").classList.toggle("show");
+				});
+		</script>
+	</body>
+</html>
