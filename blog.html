@@ -1,173 +1,198 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>المدونة الطبية | عيادة الرعاية الشاملة</title>
-		<link
-			href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap"
-			rel="stylesheet"
-		/>
-		<link rel="stylesheet" href="styles.css" />
-		<link rel="stylesheet" href="blog.css" />
-	</head>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>المدونة الطبية | عيادة الرعاية الشاملة</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="blog.css" />
+  </head>
 
-	<body>
-		<header class="site-header">
-			<div class="container header-inner">
-				<div class="brand">
-					<img
-						src="images/logo.jpg"
-						alt="شعار العيادة"
-						class="logo"
-					/>
-					<div class="brand-text">
-						<h1>عيادة الرعاية الشاملة</h1>
-						<p class="tag">رعاية طبية متميزة بثقة واحتراف</p>
-					</div>
-				</div>
-				<nav class="nav">
-					<a href="index.html">الرئيسية</a>
-					<a href="#articles">المقالات</a>
-					<a href="#faq">الأسئلة الطبية</a>
-					<a href="index.html#contact" class="cta">احجز موعد</a>
-				</nav>
-				<button class="nav-toggle" aria-label="القائمة">☰</button>
-			</div>
-		</header>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <img src="images/logo.jpg" alt="شعار العيادة" class="logo" />
+          <div class="brand-text">
+            <h1>عيادة الرعاية الشاملة</h1>
+            <p class="tag">رعاية طبية متميزة بثقة واحتراف</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <a href="index.html">الرئيسية</a>
+          <a href="#articles">المقالات</a>
+          <a href="#faq">الأسئلة الطبية</a>
+          <a href="index.html#contact" class="cta">احجز موعد</a>
+        </nav>
+        <button class="nav-toggle" aria-label="القائمة">☰</button>
+      </div>
+    </header>
 
-		<section class="blog-hero">
-			<h2>مدونة العيادة الطبية</h2>
-			<p>
-				مقالات طبية شاملة - معلومات موثوقة تساعدك على فهم صحتك بشكل أفضل
-			</p>
-		</section>
+    <section class="blog-hero">
+      <h2>مدونة العيادة الطبية</h2>
+      <p>مصدر موثوق لمعلوماتك الصحية — مقالات مبسطة يكتبها أطباء مختصون</p>
 
-		<section id="articles" class="section">
-			<div class="container">
-				<div class="articles-grid">
-					<div class="article-card">
-						<img src="images/blog/heart.jpg" alt="صحة القلب" />
-						<div class="content">
-							<h4>كيف تحافظ على صحة قلبك؟</h4>
-							<p>
-								صحة القلب تبدأ من نمط الحياة اليومي، مثل التغذية
-								السليمة، النشاط البدني، وتجنب التدخين. تناول
-								الخضروات، مارس المشي، وراقب ضغطك بانتظام.
-							</p>
-						</div>
-					</div>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="ابحث عن موضوع طبي..." />
+        <button id="searchBtn">🔍</button>
+      </div>
+    </section>
 
-					<div class="article-card">
-						<img
-							src="images/blog/teeth.webp"
-							alt="العناية بالأسنان"
-						/>
-						<div class="content">
-							<h4>العناية اليومية بالأسنان</h4>
-							<p>
-								تفريش الأسنان مرتين يوميًا والخيط الطبي يقللان
-								خطر التسوس. كما يجب زيارة طبيب الأسنان كل 6 أشهر
-								للفحص الدوري والعناية باللثة.
-							</p>
-						</div>
-					</div>
+    <section id="articles" class="section">
+      <div class="container">
+        <div class="articles-grid">
+          <!-- Article 1 -->
+          <div class="article-card">
+            <img src="images/blog/heart.jpg" alt="صحة القلب" />
+            <div class="content">
+              <h4>كيف تحافظ على صحة قلبك؟</h4>
+              <p>
+                تبدأ صحة القلب من نمط الحياة اليومي، مثل النظام الغذائي
+                المتوازن، وممارسة الرياضة المنتظمة، وتجنب التدخين. احرص على فحص
+                ضغط الدم والكوليسترول بانتظام.
+              </p>
+              <a href="#" class="read-more">اقرأ المزيد</a>
+            </div>
+          </div>
 
-					<div class="article-card">
-						<img src="images/blog/children.jpg" alt="صحة الأطفال" />
-						<div class="content">
-							<h4>صحة الأطفال والتغذية</h4>
-							<p>
-								يحتاج الأطفال لتغذية متوازنة تشمل البروتينات
-								والفواكه والخضروات. تجنب الأطعمة المصنعة وقلل من
-								السكريات للحفاظ على المناعة والنمو السليم.
-							</p>
-						</div>
-					</div>
+          <!-- Article 2 -->
+          <div class="article-card">
+            <img src="images/blog/teeth.webp" alt="العناية بالأسنان" />
+            <div class="content">
+              <h4>العناية اليومية بالأسنان واللثة</h4>
+              <p>
+                الحفاظ على نظافة الفم يقلل من خطر التسوس وأمراض اللثة. استخدم
+                معجون أسنان بالفلورايد، ونظف بين الأسنان بالخيط الطبي يوميًا.
+              </p>
+              <a href="#" class="read-more">اقرأ المزيد</a>
+            </div>
+          </div>
 
-					<div class="article-card">
-						<img src="images/blog/suger.jpg" alt="الضغط والسكر" />
-						<div class="content">
-							<h4>الفرق بين ارتفاع الضغط والسكري</h4>
-							<p>
-								كلا المرضين من أكثر الأمراض المزمنة انتشارًا.
-								الضغط يؤثر على الأوعية الدموية، والسكري على
-								مستويات الجلوكوز في الدم — لكن الوقاية واحدة:
-								أسلوب حياة صحي.
-							</p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
+          <!-- Article 3 -->
+          <div class="article-card">
+            <img src="images/blog/children.jpg" alt="صحة الأطفال" />
+            <div class="content">
+              <h4>صحة الأطفال: التغذية والنوم والنشاط</h4>
+              <p>
+                الأطفال يحتاجون لتوازن بين التغذية السليمة والنشاط البدني
+                والراحة. امنح طفلك بيئة هادئة للنوم ونظام غذائي غني
+                بالفيتامينات.
+              </p>
+              <a href="#" class="read-more">اقرأ المزيد</a>
+            </div>
+          </div>
 
-		<section id="faq" class="blog-faq">
-			<h3>أسئلة شائعة وإجابات طبية</h3>
-			<div class="faq-list">
-				<div class="faq-item">
-					<h4>ما أفضل وقت لتناول الدواء؟</h4>
-					<p>
-						يُفضل اتباع تعليمات الطبيب أو النشرة الدوائية. بعض
-						الأدوية تؤخذ قبل الطعام لتسريع الامتصاص، وأخرى بعده
-						لتجنب اضطرابات المعدة.
-					</p>
-				</div>
+          <!-- Article 4 -->
+          <div class="article-card">
+            <img src="images/blog/suger.jpg" alt="الضغط والسكر" />
+            <div class="content">
+              <h4>الفرق بين ارتفاع الضغط والسكري</h4>
+              <p>
+                كلا المرضين من أكثر الأمراض المزمنة انتشارًا. الوقاية تعتمد على
+                التغذية السليمة، والرياضة، ومتابعة الطبيب لتفادي المضاعفات.
+              </p>
+              <a href="#" class="read-more">اقرأ المزيد</a>
+            </div>
+          </div>
 
-				<div class="faq-item">
-					<h4>هل الصيام يؤثر على ضغط الدم أو السكر؟</h4>
-					<p>
-						قد يؤثر على المرضى المزمنين، لذا يُنصح باستشارة الطبيب
-						قبل الصيام لتعديل جرعات الدواء ومتابعة الحالة أثناء
-						النهار.
-					</p>
-				</div>
+          <!-- Article 5 -->
+          <div class="article-card">
+            <img src="images/blog/sleep.jpg" alt="النوم الصحي" />
+            <div class="content">
+              <h4>النوم الصحي وأثره على المناعة</h4>
+              <p>
+                النوم العميق يساعد الجسم على التجدد وتقوية المناعة. حاول النوم
+                من 7-8 ساعات يوميًا في بيئة هادئة ومظلمة.
+              </p>
+              <a href="#" class="read-more">اقرأ المزيد</a>
+            </div>
+          </div>
 
-				<div class="faq-item">
-					<h4>كيف أتعرف على نقص فيتامين د؟</h4>
-					<p>
-						أعراضه تشمل التعب العام وآلام العضلات والمفاصل. يمكن
-						الكشف عنه بتحليل دم بسيط ويُعالج بالمكملات وتعرض الشمس
-						المعتدل.
-					</p>
-				</div>
+          <!-- Article 6 -->
+          <div class="article-card">
+            <img src="images/blog/health.jpg" alt="التغذية الصحية" />
+            <div class="content">
+              <h4>أهمية التغذية المتوازنة</h4>
+              <p>
+                التغذية المتوازنة تعزز الطاقة والتركيز وتقلل من خطر الأمراض.
+                اجعل نصف طبقك من الخضروات والفواكه يوميًا.
+              </p>
+              <a href="#" class="read-more">اقرأ المزيد</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-				<div class="faq-item">
-					<h4>ما هي النصائح بعد العمليات الجراحية؟</h4>
-					<p>
-						الراحة، التغذية الجيدة، وتجنب المجهود الشديد أساسية. يجب
-						أيضًا متابعة الجرح مع الطبيب لتفادي الالتهابات.
-					</p>
-				</div>
-			</div>
-		</section>
+    <section id="faq" class="blog-faq">
+      <h3>أسئلة طبية شائعة</h3>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h4>ما أفضل وقت لتناول الدواء؟</h4>
+          <p>
+            يعتمد على نوع الدواء؛ بعض الأدوية تؤخذ قبل الطعام لتسريع الامتصاص،
+            وأخرى بعده لتجنب اضطرابات المعدة. استشر طبيبك دائمًا.
+          </p>
+        </div>
 
-		<footer class="site-footer">
-			<div class="container footer-grid">
-				<div class="footer-about">
-					<h4>عيادة الرعاية الشاملة</h4>
-					<p>
-						نقدم أفضل الخدمات الطبية بأحدث الأجهزة وفريق طبي متخصص
-						لخدمتك دائمًا.
-					</p>
-				</div>
-				<div class="footer-links">
-					<h4>روابط</h4>
-					<ul>
-						<li><a href="index.html">الرئيسية</a></li>
-						<li><a href="index.html#services">الخدمات</a></li>
-						<li><a href="#faq">الأسئلة</a></li>
-					</ul>
-				</div>
-				<div class="footer-contact">
-					<h4>تواصل معنا</h4>
-					<p>📍 القاهرة، شارع الصحة الرئيسي</p>
-					<p>📞 010-1234-5678</p>
-				</div>
-			</div>
-			<div class="footer-bottom">
-				<p>© 2025 عيادة الرعاية الشاملة. جميع الحقوق محفوظة.</p>
-			</div>
-		</footer>
-		<script src="blog.js"></script>
-	</body>
+        <div class="faq-item">
+          <h4>هل الصيام يؤثر على ضغط الدم أو السكر؟</h4>
+          <p>
+            في بعض الحالات، نعم. يجب على المرضى مراجعة الطبيب لتعديل جرعات
+            الدواء ومتابعة الحالة خلال الصيام.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h4>ما علامات نقص فيتامين د؟</h4>
+          <p>
+            الشعور بالتعب وآلام العظام والمفاصل. يمكن فحص مستواه بتحليل الدم
+            وتعويضه بالمكملات وتعرض الشمس المعتدل.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h4>نصائح بعد العمليات الجراحية</h4>
+          <p>
+            الراحة والتغذية الجيدة ضرورية. حافظ على نظافة الجرح وراجع الطبيب في
+            حال حدوث تورم أو احمرار.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-about">
+          <h4>عيادة الرعاية الشاملة</h4>
+          <p>
+            نحرص على تقديم رعاية طبية متميزة بأحدث التقنيات وفريق متخصص يسعى
+            لصحتك وراحتك.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="index.html#services">الخدمات</a></li>
+            <li><a href="#faq">الأسئلة الطبية</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>تواصل معنا</h4>
+          <p>📍 القاهرة، شارع الصحة الرئيسي</p>
+          <p>📞 010-1234-5678</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 عيادة الرعاية الشاملة. جميع الحقوق محفوظة.</p>
+      </div>
+    </footer>
+
+    <script src="blog.js"></script>
+  </body>
 </html>
